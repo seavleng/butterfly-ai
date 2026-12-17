@@ -2,14 +2,18 @@
 
 AI Research & Evidence Analysis Platform.
 
-## Vision
-
 Research smarter. Understand deeper. Trust the evidence.
 
-## Core Architecture
+## Product
+
+Butterfly AI helps users discover, analyze, compare, and verify
+information from authorized sources and turn it into evidence-based
+answers and structured research reports.
+
+## Core Capabilities
 
 - Retrieval-Augmented Generation (RAG)
-- Multi-Agent AI System
+- Multi-Agent Research Workflows
 - Evidence Analysis
 - Source Verification
 - Research Report Generation
@@ -20,8 +24,18 @@ Research smarter. Understand deeper. Trust the evidence.
 - Backend: Python, FastAPI
 - AI Orchestration: LangGraph
 - Database: PostgreSQL, pgvector
-- Authentication & Storage: Supabase
+- Authentication and Storage: Supabase
+
+## Documentation
+
+- [Product Requirements](docs/PRD.md)
+- [UX/UI Blueprint](docs/UX-UI.md)
+- [System Architecture](docs/ARCHITECTURE.md)
 
 ## Project Status
 
-Currently in development.
+Currently in the planning and foundation phase.
+
+## Development
+
+This repository is under active development.
